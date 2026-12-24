@@ -1,0 +1,252 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    min-height: 100%;
+    background-color: #dde8f0;
+    background-image:
+      linear-gradient(145deg, #dceaf2 0%, #e5ebf3 42%, #efe5e8 100%);
+    background-attachment: fixed;
+  }
+
+  body {
+    min-height: 100%;
+    position: relative;
+    background: transparent;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Vibrant fixed ambient colour mesh behind ALL tabs & panes */
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    inset: -12%;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  body::before {
+    background:
+      radial-gradient(circle 42vw at 8% 10%, rgba(13, 148, 136, 0.34), transparent 62%),
+      radial-gradient(circle 36vw at 88% 14%, rgba(14, 165, 233, 0.32), transparent 60%),
+      radial-gradient(circle 38vw at 18% 88%, rgba(99, 102, 241, 0.24), transparent 60%);
+    filter: blur(55px);
+  }
+
+  body::after {
+    background:
+      radial-gradient(circle 40vw at 86% 84%, rgba(234, 88, 12, 0.30), transparent 62%),
+      radial-gradient(circle 30vw at 52% 48%, rgba(45, 212, 191, 0.18), transparent 62%),
+      radial-gradient(circle 28vw at 62% 18%, rgba(244, 63, 94, 0.18), transparent 60%);
+    filter: blur(65px);
+  }
+
+  #root {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    background: transparent;
+  }
+}
+
+@layer components {
+  .transition-smooth {
+    @apply transition-all duration-200 ease-out;
+  }
+
+  /* Main workspace wrapper — subtle translucent mesh dot grid so panels float clearly */
+  .phoenix-ambient {
+    position: relative;
+    background-color: rgba(255, 255, 255, 0.14);
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(15, 23, 42, 0.05) 1px, transparent 0),
+      linear-gradient(135deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.08) 100%);
+    background-size: 20px 20px, 100% 100%;
+    backdrop-filter: blur(18px) saturate(165%);
+    -webkit-backdrop-filter: blur(18px) saturate(165%);
+    border: 1px solid rgba(255, 255, 255, 0.62);
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.9) inset,
+      0 18px 44px -24px rgba(15, 23, 42, 0.30);
+  }
+
+  /* Heavy liquid-glass primary container (decks, legend, analytics deck, tab sections) */
+  .glass-surface {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.44) 0%,
+      rgba(255, 255, 255, 0.19) 55%,
+      rgba(241, 248, 253, 0.30) 100%
+    );
+    backdrop-filter: blur(28px) saturate(210%);
+    -webkit-backdrop-filter: blur(28px) saturate(210%);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow:
+      0 1.5px 0 rgba(255, 255, 255, 0.95) inset,
+      1px 0 0 rgba(255, 255, 255, 0.55) inset,
+      0 -1px 0 rgba(15, 23, 42, 0.06) inset,
+      0 16px 40px -18px rgba(15, 23, 42, 0.28),
+      0 4px 12px -6px rgba(15, 23, 42, 0.10);
+  }
+
+  /* Thick structural glass panes (Header, Sidebar, ChunkInspector) */
+  .glass-panel {
+    background: linear-gradient(
+      160deg,
+      rgba(255, 255, 255, 0.42) 0%,
+      rgba(255, 255, 255, 0.18) 60%,
+      rgba(232, 245, 251, 0.28) 100%
+    );
+    backdrop-filter: blur(32px) saturate(215%);
+    -webkit-backdrop-filter: blur(32px) saturate(215%);
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.92) inset,
+      -1px 0 0 rgba(255, 255, 255, 0.45) inset,
+      0 14px 36px -20px rgba(15, 23, 42, 0.26);
+  }
+
+  /* Nested sculpted glass cards (KPIs, tables, inspector blocks, model cards) */
+  .glass-card {
+    background: linear-gradient(
+      140deg,
+      rgba(255, 255, 255, 0.48) 0%,
+      rgba(255, 255, 255, 0.20) 100%
+    );
+    backdrop-filter: blur(22px) saturate(195%);
+    -webkit-backdrop-filter: blur(22px) saturate(195%);
+    border: 1px solid rgba(255, 255, 255, 0.74);
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.94) inset,
+      0 -1px 0 rgba(15, 23, 42, 0.04) inset,
+      0 10px 26px -14px rgba(15, 23, 42, 0.24);
+  }
+
+  .glass-card:hover {
+    background: linear-gradient(
+      140deg,
+      rgba(255, 255, 255, 0.58) 0%,
+      rgba(255, 255, 255, 0.28) 100%
+    );
+    border-color: rgba(255, 255, 255, 0.92);
+  }
+
+  /* Floating high-frost HUD pills hovering above the map canvas */
+  .glass-hud {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.62) 0%,
+      rgba(241, 248, 252, 0.34) 100%
+    );
+    backdrop-filter: blur(24px) saturate(215%);
+    -webkit-backdrop-filter: blur(24px) saturate(215%);
+    border: 1px solid rgba(255, 255, 255, 0.88);
+    box-shadow:
+      0 1.5px 0 rgba(255, 255, 255, 0.96) inset,
+      0 12px 28px -12px rgba(15, 23, 42, 0.36);
+  }
+
+  /* Translucent glass buttons, selects, inputs, and status chips */
+  .glass-control {
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.54) 0%,
+      rgba(255, 255, 255, 0.28) 100%
+    );
+    backdrop-filter: blur(14px) saturate(180%);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.82);
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.95) inset,
+      0 3px 8px -4px rgba(15, 23, 42, 0.16);
+  }
+
+  .glass-divider {
+    border-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 -1px 0 rgba(15, 23, 42, 0.06) inset;
+  }
+
+  /* High-glass ruby error surface */
+  .glass-danger {
+    background: linear-gradient(
+      135deg,
+      rgba(254, 226, 226, 0.58) 0%,
+      rgba(254, 202, 202, 0.28) 100%
+    );
+    backdrop-filter: blur(26px) saturate(200%);
+    -webkit-backdrop-filter: blur(26px) saturate(200%);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.82) inset,
+      0 10px 26px -14px rgba(185, 28, 28, 0.28);
+  }
+}
+
+/* Automatically turn legacy opaque wrapper classes in App.jsx / tabs into glass */
+.bg-light-bg {
+  background-color: transparent !important;
+}
+
+.bg-card-bg {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.44) 0%,
+    rgba(255, 255, 255, 0.20) 100%
+  ) !important;
+  backdrop-filter: blur(26px) saturate(205%);
+  -webkit-backdrop-filter: blur(26px) saturate(205%);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.90) inset,
+    0 10px 28px -16px rgba(15, 23, 42, 0.24);
+}
+
+.border-border-color {
+  border-color: rgba(255, 255, 255, 0.65) !important;
+}
+
+/* Keep native select option dropdown text clearly readable on Windows Chrome/Edge */
+select option {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Frosted hairline scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(51, 65, 85, 0.24);
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(51, 65, 85, 0.42);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-surface,
+  .glass-panel,
+  .glass-card,
+  .glass-hud,
+  .glass-control,
+  .bg-card-bg {
+    background: rgba(255, 255, 255, 0.94) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ping,
+  .animate-spin {
+    animation: none !important;
+  }
+}

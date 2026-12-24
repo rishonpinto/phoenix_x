@@ -1,0 +1,157 @@
+{
+  "scenarios_in_catalog": [
+    {
+      "scenario_id": "CAL01",
+      "split": "calibration",
+      "initial_step": 0,
+      "last_truth_step": 72,
+      "initial_ignition_cell": "C2015"
+    },
+    {
+      "scenario_id": "BLIND01",
+      "split": "blind",
+      "initial_step": 0,
+      "last_truth_step": 72,
+      "initial_ignition_cell": "C2015"
+    },
+    {
+      "scenario_id": "BLIND02",
+      "split": "blind",
+      "initial_step": 0,
+      "last_truth_step": 72,
+      "initial_ignition_cell": "C2015"
+    }
+  ],
+  "calibration_metrics": {
+    "brier_new_affected_3": 0.0591,
+    "brier_new_affected_6": 0.10356,
+    "f1_new_affected_3": 0.2904,
+    "f1_new_affected_6": 0.3319,
+    "best_threshold_3": 0.1,
+    "best_threshold_6": 0.15
+  },
+  "prediction_rows": 40960,
+  "predictions_file": "C:\\Users\\LENOVO\\OneDrive\\Desktop\\phoenix_x\\backend\\benchmark_out\\benchmark_predictions.csv",
+  "checkpoint_audit": [
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 18,
+      "fused_thermal_cells": 2126,
+      "weather_packets_used": 376,
+      "wind_speed_kmh": 24.73,
+      "wind_from_deg": 72.1
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 30,
+      "fused_thermal_cells": 2558,
+      "weather_packets_used": 553,
+      "wind_speed_kmh": 26.25,
+      "wind_from_deg": 87.3
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 42,
+      "fused_thermal_cells": 2802,
+      "weather_packets_used": 735,
+      "wind_speed_kmh": 28.64,
+      "wind_from_deg": 110.8
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 54,
+      "fused_thermal_cells": 3061,
+      "weather_packets_used": 954,
+      "wind_speed_kmh": 30.33,
+      "wind_from_deg": 107.2
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 66,
+      "fused_thermal_cells": 3277,
+      "weather_packets_used": 1191,
+      "wind_speed_kmh": 29.83,
+      "wind_from_deg": 81.6
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 18,
+      "fused_thermal_cells": 2164,
+      "weather_packets_used": 357,
+      "pred_pos_3": 1,
+      "pred_pos_6": 69
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 30,
+      "fused_thermal_cells": 2579,
+      "weather_packets_used": 537,
+      "pred_pos_3": 1,
+      "pred_pos_6": 89
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 42,
+      "fused_thermal_cells": 2805,
+      "weather_packets_used": 733,
+      "pred_pos_3": 1,
+      "pred_pos_6": 134
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 54,
+      "fused_thermal_cells": 3069,
+      "weather_packets_used": 934,
+      "pred_pos_3": 0,
+      "pred_pos_6": 167
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 66,
+      "fused_thermal_cells": 3253,
+      "weather_packets_used": 1172,
+      "pred_pos_3": 0,
+      "pred_pos_6": 122
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 18,
+      "fused_thermal_cells": 2132,
+      "weather_packets_used": 348,
+      "pred_pos_3": 0,
+      "pred_pos_6": 95
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 30,
+      "fused_thermal_cells": 2555,
+      "weather_packets_used": 540,
+      "pred_pos_3": 0,
+      "pred_pos_6": 101
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 42,
+      "fused_thermal_cells": 2774,
+      "weather_packets_used": 725,
+      "pred_pos_3": 0,
+      "pred_pos_6": 217
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 54,
+      "fused_thermal_cells": 3016,
+      "weather_packets_used": 936,
+      "pred_pos_3": 0,
+      "pred_pos_6": 150
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 66,
+      "fused_thermal_cells": 3230,
+      "weather_packets_used": 1187,
+      "pred_pos_3": 0,
+      "pred_pos_6": 147
+    }
+  ]
+}

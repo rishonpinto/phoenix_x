@@ -1,0 +1,6 @@
+﻿{
+    "min_elevation_m":  45,
+    "resolution_m":  30,
+    "source":  "USGS 3DEP",
+    "max_elevation_m":  2850
+}

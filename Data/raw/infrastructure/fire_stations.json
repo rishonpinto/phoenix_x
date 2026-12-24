@@ -1,0 +1,16 @@
+﻿{
+    "fire_stations":  [
+                          {
+                              "station_id":  "FS_001",
+                              "name":  "Bakersfield Fire Station 1",
+                              "longitude":  -119.0187,
+                              "latitude":  35.3733
+                          },
+                          {
+                              "station_id":  "FS_002",
+                              "name":  "Fresno Fire Station",
+                              "longitude":  -119.7726,
+                              "latitude":  36.7469
+                          }
+                      ]
+}

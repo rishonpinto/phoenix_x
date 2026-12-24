@@ -1,0 +1,16 @@
+﻿{
+    "total_scenes":  48,
+    "collections":  [
+                        {
+                            "date":  "2024-01-15",
+                            "cloud_cover":  2.5,
+                            "id":  "sentinel2_2024_01"
+                        },
+                        {
+                            "date":  "2024-02-10",
+                            "cloud_cover":  5.2,
+                            "id":  "sentinel2_2024_02"
+                        }
+                    ],
+    "version":  "1.0"
+}

@@ -1,0 +1,17 @@
+﻿{
+  "status": "live",
+  "weather_stations": [
+    {
+      "station_id": "WS-01",
+      "name": "Haralur Ridge Gauge",
+      "latitude": 12.90,
+      "longitude": 77.66,
+      "temperature": 28.5,
+      "humidity": 52,
+      "wind_speed": 14.0,
+      "wind_direction": "E",
+      "condition": "Clear"
+    }
+  ],
+  "forecast": []
+}

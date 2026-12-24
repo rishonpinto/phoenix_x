@@ -1,0 +1,26 @@
+﻿{
+    "features":  [
+                     {
+                         "properties":  {
+                                            "validation_id":  "VAL_2023_001",
+                                            "acres":  2500,
+                                            "fire_name":  "Test Fire 1"
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              [
+                                                                  -120.5,
+                                                                  38.5
+                                                              ],
+                                                              [
+                                                                  -120.3,
+                                                                  38.5
+                                                              ]
+                                                          ],
+                                          "type":  "Polygon"
+                                      }
+                     }
+                 ],
+    "type":  "FeatureCollection"
+}

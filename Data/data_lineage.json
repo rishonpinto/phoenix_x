@@ -1,0 +1,6 @@
+﻿{
+    "satellite_data":  {
+                           "processing_level":  "L2A",
+                           "source":  "Copernicus Sentinel-2"
+                       }
+}

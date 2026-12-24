@@ -1,0 +1,26 @@
+﻿{
+    "features":  [
+                     {
+                         "properties":  {
+                                            "name":  "Dixie Fire",
+                                            "fire_id":  "FIRE_2023_001",
+                                            "acres":  963309
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              [
+                                                                  -121.5,
+                                                                  40.2
+                                                              ],
+                                                              [
+                                                                  -121.3,
+                                                                  40.2
+                                                              ]
+                                                          ],
+                                          "type":  "Polygon"
+                                      }
+                     }
+                 ],
+    "type":  "FeatureCollection"
+}

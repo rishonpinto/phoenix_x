@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-19T18:29:24.825928+00:00",
+  "platform": "PHOENIX X - Fireline Intelligence",
+  "offline_mode": true,
+  "data": {
+    "scenario_name": "PHOENIX X Session Report",
+    "strategy": "phoenix_x_adaptive",
+    "is_contained": false,
+    "containment_minutes": null,
+    "burned_area_hectares": 15.0,
+    "peak_burning_cells": 14,
+    "peak_total_intensity": 7.949,
+    "suppressed_cells": 1,
+    "resources_consumed_liters": 2400.0,
+    "water_liters_per_suppressed_cell": 2400.0,
+    "suppression_success_rate": 0.5
+  }
+}

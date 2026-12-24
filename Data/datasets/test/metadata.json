@@ -1,0 +1,5 @@
+﻿{
+    "total_samples":  400,
+    "file_name":  "test_set_v1.tfrecord",
+    "purpose":  "Final evaluation"
+}

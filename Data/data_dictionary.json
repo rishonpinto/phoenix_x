@@ -1,0 +1,28 @@
+﻿{
+    "satellite_bands":  [
+                            {
+                                "wavelength_nm":  490,
+                                "resolution_m":  10,
+                                "band_id":  "B2",
+                                "name":  "Blue"
+                            },
+                            {
+                                "wavelength_nm":  560,
+                                "resolution_m":  10,
+                                "band_id":  "B3",
+                                "name":  "Green"
+                            },
+                            {
+                                "wavelength_nm":  665,
+                                "resolution_m":  10,
+                                "band_id":  "B4",
+                                "name":  "Red"
+                            },
+                            {
+                                "wavelength_nm":  842,
+                                "resolution_m":  10,
+                                "band_id":  "B8",
+                                "name":  "NIR"
+                            }
+                        ]
+}

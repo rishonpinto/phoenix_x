@@ -1,0 +1,10 @@
+﻿{
+    "source":  "USGS Wildlife Database",
+    "total_species":  125,
+    "species":  [
+                    {
+                        "name":  "California Peregrine Falcon",
+                        "species_id":  "CAPR"
+                    }
+                ]
+}

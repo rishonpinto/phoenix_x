@@ -1,0 +1,17 @@
+﻿{
+    "validation_set":  {
+                           "no_fire":  504,
+                           "fire":  96,
+                           "total":  600
+                       },
+    "test_set":  {
+                     "no_fire":  336,
+                     "fire":  64,
+                     "total":  400
+                 },
+    "training_set":  {
+                         "no_fire":  3360,
+                         "fire":  640,
+                         "total":  4000
+                     }
+}

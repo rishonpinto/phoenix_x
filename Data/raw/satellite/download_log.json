@@ -1,0 +1,9 @@
+﻿{
+    "download_history":  [
+                             {
+                                 "status":  "completed",
+                                 "download_id":  "DL_001",
+                                 "file_name":  "sentinel2_2024_01.tif"
+                             }
+                         ]
+}

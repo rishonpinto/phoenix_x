@@ -1,0 +1,26 @@
+﻿{
+    "features":  [
+                     {
+                         "properties":  {
+                                            "zone_id":  "EVAC_001",
+                                            "zone_name":  "Downtown Bakersfield",
+                                            "population":  15000
+                                        },
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "coordinates":  [
+                                                              [
+                                                                  -119.02,
+                                                                  35.37
+                                                              ],
+                                                              [
+                                                                  -119,
+                                                                  35.37
+                                                              ]
+                                                          ],
+                                          "type":  "Polygon"
+                                      }
+                     }
+                 ],
+    "type":  "FeatureCollection"
+}

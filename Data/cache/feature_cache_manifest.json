@@ -1,0 +1,11 @@
+﻿{
+    "cache_ttl_hours":  24,
+    "cached_features":  [
+                            {
+                                "feature_id":  "terrain_features",
+                                "size_mb":  450,
+                                "type":  "static"
+                            }
+                        ],
+    "last_updated":  "2026-12-20T00:20:47Z"
+}

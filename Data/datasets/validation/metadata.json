@@ -1,0 +1,5 @@
+﻿{
+    "total_samples":  600,
+    "file_name":  "val_set_v1.tfrecord",
+    "purpose":  "Hyperparameter tuning"
+}

@@ -1,0 +1,16 @@
+﻿{
+    "weather_stations":  [
+                             {
+                                 "station_id":  "KBFL",
+                                 "name":  "Bakersfield",
+                                 "longitude":  -119.0186,
+                                 "latitude":  35.433
+                             },
+                             {
+                                 "station_id":  "KFRM",
+                                 "name":  "Fresno",
+                                 "longitude":  -119.9181,
+                                 "latitude":  36.7761
+                             }
+                         ]
+}

@@ -1,0 +1,15 @@
+﻿{
+    "satellite":  {
+                      "primary":  {
+                                      "cost":  "Free",
+                                      "name":  "Copernicus Sentinel-2",
+                                      "bands":  12
+                                  }
+                  },
+    "weather":  {
+                    "primary":  {
+                                    "cost":  "Free",
+                                    "name":  "NOAA GFS"
+                                }
+                }
+}

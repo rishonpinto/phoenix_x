@@ -1,0 +1,76 @@
+{
+  "alerts": [
+    {
+      "id": "IGN-38-9-1798108633928",
+      "title": "Chunk Ignited: R38, C9",
+      "severity": "High",
+      "status": "Active",
+      "location": "Sector E-2 (R38, C9)",
+      "timestamp": "12/24/2026, 4:07:13 PM",
+      "message": "Manual ignition on Wet Grass chunk. Run Predict to forecast spread."
+    },
+    {
+      "id": "IGN-50-3-1798108633092",
+      "title": "Chunk Ignited: R50, C3",
+      "severity": "High",
+      "status": "Active",
+      "location": "Sector G-1 (R50, C3)",
+      "timestamp": "12/24/2026, 4:07:13 PM",
+      "message": "Manual ignition on Trees chunk. Run Predict to forecast spread."
+    },
+    {
+      "id": "IGN-54-16-1798108632157",
+      "title": "Chunk Ignited: R54, C16",
+      "severity": "High",
+      "status": "Active",
+      "location": "Sector G-3 (R54, C16)",
+      "timestamp": "12/24/2026, 4:07:12 PM",
+      "message": "Manual ignition on Dry Grass chunk. Run Predict to forecast spread."
+    },
+    {
+      "id": "IGN-46-36-1798108631394",
+      "title": "Chunk Ignited: R46, C36",
+      "severity": "High",
+      "status": "Active",
+      "location": "Sector F-5 (R46, C36)",
+      "timestamp": "12/24/2026, 4:07:11 PM",
+      "message": "Manual ignition on Trees chunk. Run Predict to forecast spread."
+    },
+    {
+      "id": "IGN-40-50-1798108630637",
+      "title": "Chunk Ignited: R40, C50",
+      "severity": "High",
+      "status": "Active",
+      "location": "Sector F-7 (R40, C50)",
+      "timestamp": "12/24/2026, 4:07:10 PM",
+      "message": "Manual ignition on Trees chunk. Run Predict to forecast spread."
+    },
+    {
+      "id": "IGN-24-49-1798108629802",
+      "title": "Chunk Ignited: R24, C49",
+      "severity": "High",
+      "status": "Active",
+      "location": "Sector D-7 (R24, C49)",
+      "timestamp": "12/24/2026, 4:07:09 PM",
+      "message": "Manual ignition on Dry Grass chunk. Run Predict to forecast spread."
+    },
+    {
+      "id": "IGN-12-53-1798108628946",
+      "title": "Chunk Ignited: R12, C53",
+      "severity": "High",
+      "status": "Active",
+      "location": "Sector B-7 (R12, C53)",
+      "timestamp": "12/24/2026, 4:07:08 PM",
+      "message": "Manual ignition on Dry Grass chunk. Run Predict to forecast spread."
+    },
+    {
+      "id": "IGN-14-52-1798108599295",
+      "title": "Chunk Ignited: R14, C52",
+      "severity": "High",
+      "status": "Acknowledged",
+      "location": "Sector B-7 (R14, C52)",
+      "timestamp": "12/24/2026, 4:06:39 PM",
+      "message": "Manual ignition on Dry Grass chunk. Run Predict to forecast spread."
+    }
+  ]
+}

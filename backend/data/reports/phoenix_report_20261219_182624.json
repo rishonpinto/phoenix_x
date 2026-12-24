@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-19T18:26:24.104968+00:00",
+  "platform": "PHOENIX X - Fireline Intelligence",
+  "offline_mode": true,
+  "data": {
+    "scenario_name": "Standard Wind Spread",
+    "strategy": "phoenix_x_adaptive",
+    "is_contained": false,
+    "containment_minutes": null,
+    "burned_area_hectares": 34.0,
+    "peak_burning_cells": 23,
+    "peak_total_intensity": 11.093,
+    "suppressed_cells": 3,
+    "resources_consumed_liters": 5100.0,
+    "water_liters_per_suppressed_cell": 1700.0,
+    "suppression_success_rate": 0.6
+  }
+}
